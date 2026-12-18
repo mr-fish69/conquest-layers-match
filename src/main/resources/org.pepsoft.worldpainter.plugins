@@ -1,0 +1,7 @@
+{
+  "name": "Conquest Layer Match",
+  "version": "1.0.0",
+  "classes": [
+    "com.conquestlayermatch.ConquestLayerMatchPlugin"
+  ]
+}
